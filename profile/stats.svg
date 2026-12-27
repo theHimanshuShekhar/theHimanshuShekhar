@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Himanshu Shekhar&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 24, Total Commits  (last year) : 3870, Total PRs: 300, Total Issues: 812, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 24, Total Commits  (last year) : 3910, Total PRs: 310, Total Issues: 816, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 67.83532441375817;
+        stroke-dashoffset: 67.70814151395291;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >300</text>
+      >310</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >812</text>
+      >816</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
